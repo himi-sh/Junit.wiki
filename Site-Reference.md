@@ -1,3 +1,4 @@
 - https://github.com/junit-team/junit/wiki/Test-runners
 - http://examples.javacodegeeks.com/core-java/junit/junit-runwith-example/
 - http://docs.mockito.googlecode.com/hg/latest/org/mockito/runners/MockitoJUnitRunner.html
+- http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html
